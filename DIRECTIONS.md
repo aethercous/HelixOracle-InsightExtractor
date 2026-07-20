@@ -1,4 +1,4 @@
-# Directions — HelixOracle-InsightExtractor
+# Directions — doc-insight-extractor
 
 ## What this is
 Document insight oracle. Reads `.txt`, `.md`, or `.pdf`, chunks text, and extracts decisions, risks, action items, and open questions via LLM.
